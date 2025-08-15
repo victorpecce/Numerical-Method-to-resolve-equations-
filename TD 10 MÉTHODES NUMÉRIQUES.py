@@ -70,23 +70,6 @@ def racine(a, n, e):
     return v
     
 print(racine(2, 2, 10**(-3 )))
-
-
-#exercice 3
-
-
-
-
-
-
-
-
-
-
-
-
-
-
     
 #exercice 4
 
